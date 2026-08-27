@@ -1,0 +1,5 @@
+# Personal daily notes — instance-specific, not part of the shared template.
+# These live and get tracked normally in your private fork; kept out of the
+# public template repo.
+[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].md
+LATEST.md

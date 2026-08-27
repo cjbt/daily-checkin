@@ -1,0 +1,14 @@
+# Latest state (auto-overwritten — always the most recent finalized day)
+
+This file is a single small pointer, always overwritten (never appended) when
+a day is finalized. Read *this* file to resume context — not the full dated
+history — unless you specifically need more detail than the summary gives.
+
+Last finalized: YYYY-MM-DD
+
+## Carry-over
+- [ ] (unfinished items from the prior day, if any)
+
+## Summary
+(2-4 sentences: what was worked on/discussed, open threads, anything needed
+to pick up tomorrow with no other context.)
