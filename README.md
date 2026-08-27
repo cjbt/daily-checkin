@@ -39,5 +39,3 @@ here and never pushed to this public repo. Instead:
 2. Fork it privately (`gh repo fork <this-repo> --fork-name daily-checkin-private`,
    then set the fork to private) — that private fork is your real,
    day-to-day instance, with personal files force-added and tracked there.
-3. When you change companies, just fork this template again into a fresh
-   private repo rather than carrying old employer's task history forward.
