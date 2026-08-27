@@ -28,14 +28,3 @@ you worked on last time (from `LATEST.md`) and ask what you want to work on
 today. Throughout the day it adds/checks off items collaboratively; at the
 end of a day it archives completed items, refreshes the summary, and logs a
 tally line.
-
-## Why a public template + private fork
-
-`LATEST.md` and the dated `YYYY-MM-DD.md` files hold your actual task
-content, which can include employer-specific details — they're gitignored
-here and never pushed to this public repo. Instead:
-
-1. This public repo holds only the reusable skill/template.
-2. Fork it privately (`gh repo fork <this-repo> --fork-name daily-checkin-private`,
-   then set the fork to private) — that private fork is your real,
-   day-to-day instance, with personal files force-added and tracked there.
